@@ -1,0 +1,121 @@
+
+PROBABILITY QUICK GUIDE – WHAT TO USE & WHEN
+===========================================
+
+This document helps you IDENTIFY which probability concept to apply
+in exams, interviews, and platforms like HackerRank.
+
+-------------------------------------------------
+1. INDEPENDENT PROBABILITY
+-------------------------------------------------
+Use when:
+• Events do NOT affect each other
+• Probabilities remain the same
+
+Keywords:
+• With replacement
+• Independent
+• Dice tosses, coin flips
+
+Formula:
+P(A ∩ B) = P(A) × P(B)
+
+-------------------------------------------------
+2. DEPENDENT PROBABILITY
+-------------------------------------------------
+Use when:
+• One event changes the probability of the next
+• Sampling WITHOUT replacement
+
+Keywords:
+• Without replacement
+• Remaining, left over
+• After first selection
+
+Formula:
+P(A ∩ B) = P(A) × P(B | A)
+
+-------------------------------------------------
+3. CONDITIONAL PROBABILITY
+-------------------------------------------------
+Use when:
+• The question contains “GIVEN THAT”
+• Probability updates after knowing an event occurred
+
+Formula:
+P(A | B) = P(A ∩ B) / P(B)
+
+-------------------------------------------------
+4. BAYES’ THEOREM
+-------------------------------------------------
+Use when:
+• Asked to find CAUSE from RESULT
+• Multiple sources or categories exist
+
+Keywords:
+• Given defective, which plant?
+• Given disease, which test?
+• Origin/source problems
+
+Formula:
+P(A | B) = [P(B | A) × P(A)] / P(B)
+
+-------------------------------------------------
+5. NAIVE BAYES
+-------------------------------------------------
+Use when:
+• Multiple features given
+• Conditional independence is ASSUMED
+• Mostly ML / classification problems
+
+Keywords:
+• Independent features
+• Text classification, spam detection
+
+Formula:
+P(C | X₁, X₂, ...) ∝ P(C) × Π P(Xᵢ | C)
+
+NOTE:
+❌ Not used in basic probability puzzles
+
+-------------------------------------------------
+6. UNION OF EVENTS (INCLUSION–EXCLUSION)
+-------------------------------------------------
+Use when:
+• The question asks for OR
+
+Keywords:
+• Or
+• At least one
+
+Formula:
+P(A ∪ B) = P(A) + P(B) − P(A ∩ B)
+
+-------------------------------------------------
+7. COMPLEMENTARY PROBABILITY
+-------------------------------------------------
+Use when:
+• Easier to find NOT happening
+
+Formula:
+P(A) = 1 − P(not A)
+
+-------------------------------------------------
+INSTANT DECISION TABLE
+-------------------------------------------------
+• AND (no replacement) → Dependent Probability
+• AND (replacement) → Independent Probability
+• OR → Inclusion–Exclusion
+• GIVEN THAT → Conditional Probability
+• Result → Cause → Bayes’ Theorem
+• ML Classification → Naive Bayes
+
+-------------------------------------------------
+ONE-LINE MEMORY RULE 🧠
+-------------------------------------------------
+Replacement decides dependence.
+OR decides inclusion–exclusion.
+“Given that” decides conditional.
+Cause-from-result decides Bayes.
+
+===========================================

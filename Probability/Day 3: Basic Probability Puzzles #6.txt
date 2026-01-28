@@ -1,0 +1,87 @@
+PROBABILITY REVISION NOTE
+========================
+
+Problem Type:
+-------------
+Ball transfer between bags → CONDITIONAL PROBABILITY
+(Not permutation or combination)
+
+Key Insight:
+------------
+If an experiment happens in stages and the first stage
+changes the probability space of the second stage,
+then combinations (nCr) should NOT be used.
+
+This problem uses the Law of Total Probability.
+
+----------------------------------------------------
+
+Problem Statement (Summary):
+----------------------------
+Bag X: 5 white, 4 black (9 total)
+Bag Y: 7 white, 6 black (13 total)
+
+1 ball is drawn from Bag X (color unknown) and placed into Bag Y.
+Then 1 ball is drawn from Bag Y.
+Find the probability that this ball is black.
+
+----------------------------------------------------
+
+Step-by-Step Solution:
+---------------------
+
+Step 1: Probabilities from Bag X
+--------------------------------
+P(White from X) = 5/9
+P(Black from X) = 4/9
+
+Step 2: Conditional Probabilities from Bag Y
+--------------------------------------------
+
+Case 1: White transferred to Y
+Bag Y → 8 white, 6 black (14 total)
+P(Black from Y | White transferred) = 6/14 = 3/7
+
+Case 2: Black transferred to Y
+Bag Y → 7 white, 7 black (14 total)
+P(Black from Y | Black transferred) = 7/14 = 1/2
+
+Step 3: Law of Total Probability
+--------------------------------
+P(Black from Y) =
+P(WX)·P(BY | WX) + P(BX)·P(BY | BX)
+
+= (5/9 × 3/7) + (4/9 × 1/2)
+
+Step 4: Final Calculation
+-------------------------
+= 15/63 + 14/63
+= 29/63
+
+----------------------------------------------------
+
+Final Answer:
+-------------
+29/63
+
+----------------------------------------------------
+
+IMPORTANT EXAM RULE:
+--------------------
+If you see:
+- draw → transfer → draw again
+- without observing color
+- bag / urn problems
+
+DO NOT use permutations or combinations.
+ALWAYS use conditional probability.
+
+----------------------------------------------------
+
+Quick Decision Table:
+---------------------
+Choosing groups → nCr
+Counting arrangements → permutations
+Sequential random events → conditional probability (✓)
+
+----------------------------------------------------

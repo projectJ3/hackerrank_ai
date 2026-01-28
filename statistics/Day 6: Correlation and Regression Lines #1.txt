@@ -1,0 +1,162 @@
+
+REGRESSION ↔ CORRELATION CHEAT SHEET
+(HackerRank / Exams)
+
+================================================
+A) UNIVERSAL SOLVING TEMPLATE
+================================================
+
+1. IDENTIFY REGRESSION TYPES
+- Regression of y on x
+- Regression of x on y
+They are NOT interchangeable.
+
+2. CONVERT TO SLOPE FORM
+
+Regression of y on x:
+ax + by + c = 0
+=> y = (-a/b)x - (c/b)
+Slope: b_yx = -a / b
+
+Regression of x on y:
+dx + ey + f = 0
+=> x = (-e/d)y - (f/d)
+Slope: b_xy = -e / d
+
+3. GOLDEN FORMULA
+r² = b_xy × b_yx
+
+4. FIND r
+r = sqrt(b_xy × b_yx)
+
+5. SIGN OF r
+- Both slopes positive → r positive
+- Both slopes negative → r negative
+- Mixed signs → INVALID regression pair
+
+6. ROUNDING
+Round to required decimal places (usually 2).
+
+================================================
+B) COMMON HACKERRANK TRAPS & MISTAKES ⚠️
+================================================
+
+1. MIXING REGRESSION TYPES
+Mistake:
+Treating y on x and x on y as the same.
+Fix:
+Always isolate y for y-on-x, isolate x for x-on-y.
+
+------------------------------------------------
+
+2. USING WRONG SLOPE
+Mistake:
+Using slope of y-on-x twice.
+Fix:
+You MUST extract two DIFFERENT slopes.
+
+------------------------------------------------
+
+3. FORGETTING THE SIGN OF r
+Mistake:
+Taking only +sqrt.
+Fix:
+Check slope signs before final answer.
+
+------------------------------------------------
+
+4. ASSUMING r = b_yx
+Mistake:
+Thinking correlation equals regression slope.
+Fix:
+Correlation is NOT a regression coefficient.
+
+------------------------------------------------
+
+5. ROUNDING TOO EARLY
+Mistake:
+Rounding slopes before multiplying.
+Fix:
+Compute fully → round only final r.
+
+------------------------------------------------
+
+6. PRINTING EXTRA TEXT
+Mistake:
+Printing explanations with answer.
+Fix:
+Print ONLY the numeric value.
+
+------------------------------------------------
+
+7. FLOAT PRECISION ERRORS
+Mistake:
+Using fractions inconsistently.
+Fix:
+Use float math + formatting.
+
+================================================
+C) DECISION TREE: WHICH FORMULA TO USE?
+================================================
+
+START
+ |
+ |-- Does the question give raw data points (x, y)?
+ |        |
+ |        |-- YES → Use Pearson formula:
+ |        |          r = Σ[(x-x̄)(y-ȳ)] / sqrt(Σ(x-x̄)² Σ(y-ȳ)²)
+ |        |
+ |        |-- NO
+ |
+ |-- Does the question give two regression equations?
+ |        |
+ |        |-- YES → Use:
+ |        |          r² = b_xy × b_yx
+ |        |
+ |        |-- NO
+ |
+ |-- Does the question ask for regression line only?
+ |        |
+ |        |-- YES → Use least squares formulas
+ |
+ |-- Does the question involve probability?
+ |        |
+ |        |-- YES → Use conditional / Bayes / inclusion-exclusion
+ |
+END
+
+================================================
+D) MEMORY TRICKS 🧠
+================================================
+
+• Correlation = geometric mean of regression slopes
+• Regression lines intersect at (x̄, ȳ)
+• r is always between -1 and +1
+• If r = 0 → regression lines are perpendicular
+
+================================================
+E) REUSABLE PYTHON TEMPLATE
+================================================
+
+import math
+
+# Regression of y on x: ax + by + c = 0
+a1, b1, c1 = A, B, C
+
+# Regression of x on y: dx + ey + f = 0
+a2, b2, c2 = D, E, F
+
+b_yx = -a1 / b1
+b_xy = -b2 / a2
+
+r = math.sqrt(b_xy * b_yx)
+
+if b_xy < 0 and b_yx < 0:
+    r = -r
+
+print(f"{r:.2f}")
+
+================================================
+
+This single document is sufficient for ALL
+HackerRank regression ↔ correlation problems.

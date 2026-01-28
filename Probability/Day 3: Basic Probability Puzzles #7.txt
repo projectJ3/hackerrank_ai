@@ -1,0 +1,64 @@
+
+CONDITIONAL PROBABILITY & BAYES' THEOREM – QUICK REFERENCE
+=========================================================
+
+Problem Type:
+-------------
+• Conditional Probability
+• Bayes’ Theorem
+• Law of Total Probability
+
+How to Recognize These Problems:
+-------------------------------
+1. Multiple sources/causes (e.g., Plant A, B, C / Bags / Factories).
+2. Each source has:
+   - A prior probability (production, proportion, chance of selection).
+   - A conditional probability (defective rate, success rate, etc.).
+3. The question says:
+   - “Given that the item is defective / event has occurred”
+4. Asked to find:
+   - Probability of a source GIVEN an outcome.
+
+Key Formula (Bayes’ Theorem):
+----------------------------
+P(A | D) = [ P(D | A) × P(A) ] / P(D)
+
+Where:
+P(D) = P(D | A)P(A) + P(D | B)P(B) + P(D | C)P(C)
+
+Step-by-Step Approach:
+----------------------
+1. Compute total production → find priors:
+   P(A), P(B), P(C)
+
+2. Write given conditional probabilities:
+   P(D | A), P(D | B), P(D | C)
+
+3. Calculate total probability of the event:
+   P(D) using Law of Total Probability
+
+4. Apply Bayes’ theorem:
+   P(A | D)
+
+5. Simplify the result into an irreducible fraction.
+
+Example Pattern (HackerRank Style):
+----------------------------------
+• Total items = sum of all sources
+• Numerator = defective items from required source
+• Denominator = total defective items
+• Final answer = Numerator / Denominator (simplified)
+
+Exam / Interview Tip:
+---------------------
+If the question asks:
+“Given the outcome, what is the probability of the cause?”
+
+→ Immediately think: BAYES’ THEOREM
+
+Output Tip (HackerRank):
+-----------------------
+• Print the answer as a plain irreducible fraction: A/B
+• No extra text, spaces, or formatting
+
+=========================================================

@@ -1,0 +1,41 @@
+URN PROBABILITY PROBLEMS – QUICK REFERENCE GUIDE
+
+1.  Problem Type Discrete Probability – Independent Events (Urn
+    Problems)
+
+2.  Step-by-Step Method Step 1: Write probabilities for each urn P(R_i)
+    = red balls / total balls P(B_i) = black balls / total balls
+
+Step 2: Translate the condition Exactly k reds → choose which urns give
+red At least 1 red → 1 − (all black) All red → multiply all red
+probabilities
+
+Step 3: Enumerate valid cases For n urns and k reds → C(n, k) cases If
+urns differ, compute each case separately
+
+Step 4: Multiply probabilities within a case Independent events →
+multiply
+
+Step 5: Add probabilities of all valid cases Mutually exclusive outcomes
+→ add
+
+Step 6: Reduce the fraction
+
+3.  Universal Rule Independent → Multiply Exclusive → Add
+
+4.  Shortcut Formulas Exactly 1 black: Σ [ P(B_i) × Π P(R_j≠i) ]
+
+Exactly 1 red: Σ [ P(R_i) × Π P(B_j≠i) ]
+
+At least 1 red: 1 − Π P(B_i)
+
+All red: Π P(R_i)
+
+5.  Interview Tips • Never use binomial distribution if urns differ •
+    Always explain reasoning clearly • Use clean fractions
+
+6.  One-line Interview Explanation “Since draws are independent, I
+    enumerate all mutually exclusive outcomes satisfying the condition,
+    multiply probabilities within each case, and sum them.”
+
+END
